@@ -1,0 +1,144 @@
+{
+  "slug": "my_next_song",
+  "title": "MY SONG TITLE",
+  "subtitle": "Subtitle",
+  "subtitleCompact": "Subtitle",
+  "edition": "ORIGINAL EDITION",
+  "artist": "Artist Name",
+  "artistRole": "Artist Name (Vocal)",
+  "producer": "Producer Name",
+  "language": "ja",
+  "fps": 60,
+  "audio": {
+    "full": "assets/song.wav",
+    "acapella": "assets/acapella.wav",
+    "noVocals": "build/demucs/htdemucs/song/no_vocals.wav",
+    "lyrics": "assets/lyrics.txt"
+  },
+  "outputs": {
+    "timeline": "config/timeline.json",
+    "editPlan": "config/edit_plan.json",
+    "karaokeAss": "build/karaoke.ass",
+    "lipsync": "build/lipsync.json",
+    "beats": "build/beats.json",
+    "audioEnergy": "build/audio_energy.json",
+    "choreographyVrma": "build/dance.vrma",
+    "stageRaw": "build/stage_raw.mp4",
+    "lyricRaw": "build/lyric_raw.mp4",
+    "remotionRaw": "build/remotion_raw.mp4",
+    "hybridMp4": "output/my_next_song_hybrid.mp4",
+    "shortsMp4": "output/my_next_song_shorts_9x16.mp4",
+    "shortsDir": "build/shorts",
+    "subtitlesDir": "output"
+  },
+  "palette": {
+    "bgDark": "#090614",
+    "bgNight": "#120B29",
+    "deepDark": "#080514",
+    "stageBg": "#0D071E",
+    "stageBridgeBg": "#090518",
+    "white": "#FFFFFF",
+    "primary": "#A855F7",
+    "violet": "#7C3AED",
+    "lavender": "#C084FC",
+    "accent": "#FF4FA3",
+    "secondary": "#00E5FF",
+    "redShift": "#FF2A6D"
+  },
+  "stage3d": {
+    "vrm": "assets/avatar.vrm",
+    "stageModel": "assets/tropical_island.glb",
+    "stagePosition": [0, -0.1, 0],
+    "stageRotationY": 3.14159265,
+    "skyboxModel": "assets/milky_way_skybox_hdri_panorama.glb",
+    "skyboxScale": 90,
+    "microphoneModel": "assets/microphone_3d.glb",
+    "microphoneEnabled": true,
+    "invertRootZ": false,
+    "particleSymbols": ["0", "1", "♥"],
+    "choreography": {
+      "blendFrames": 36,
+      "motionsDir": "assets/motions",
+      "defaultClip": ["sing_main", 0.82],
+      "clips": {
+        "idle_calm": ["Thankful.fbx", "Female Standing Pose.fbx"],
+        "sing_main": ["Singing.fbx"],
+        "dance_main": ["Hip Hop Dancing.fbx"],
+        "dance_arms": ["Arms Hip Hop Dance.fbx"],
+        "bridge_calm": ["Singing.fbx", "Thankful.fbx"]
+      },
+      "sectionMap": {
+        "intro_credits": ["idle_calm", 0.72],
+        "verse_1": ["sing_main", 0.82],
+        "pre_chorus_1": ["sing_main", 0.85],
+        "chorus_1": ["dance_main", 0.80],
+        "dance_break": ["dance_main", 0.84],
+        "verse_2": ["sing_main", 0.82],
+        "pre_chorus_2": ["sing_main", 0.85],
+        "chorus_2": ["dance_main", 0.80],
+        "bridge": ["bridge_calm", 0.72],
+        "final_chorus": ["dance_main", 0.82],
+        "outro": ["idle_calm", 0.68]
+      }
+    }
+  },
+  "lyricVideo": {
+    "starryBgImage": "assets/milky_way_sky.jpg",
+    "chatHeader": "LIVE_STREAM // CHAT",
+    "chatHandle": "@artist",
+    "listenerHandle": "@listener",
+    "openingCredits": [
+      { "label": "VOCAL", "value": "Artist Name", "colorKey": "lavender" },
+      { "label": "PRODUCER", "value": "Producer Name", "colorKey": "accent" },
+      { "label": "3D MODEL", "value": "Model Author", "colorKey": "secondary" }
+    ],
+    "dropLabels": ["CHOP!", "PING!", "SYNTH!", "DROP!", "BASS!", "WUB!"],
+    "wordGags": {
+      "binary": null,
+      "lamp": null,
+      "heart": null
+    }
+  },
+  "remotion": {
+    "compositionId": "ZeroToOneRemotion",
+    "shortsBridgeCompositionId": "ZeroToOneShortsBridge",
+    "verse1Title": "INITIALIZING // MY SONG TITLE",
+    "verse1Badge": "ARTIST // STAGE",
+    "verse2WindowTitle": "LIVE_OS // STREAM_STUDIO",
+    "verse2ChatMessages": [
+      { "user": "listener_01", "text": "Great track!", "type": "heart" },
+      { "user": "fan_02", "text": "Love the vocals!", "type": "note" }
+    ],
+    "outroMessage": "Thank you!",
+    "outroSubtext": "Thank you for watching"
+  },
+  "credits": {
+    "introLine1": "Vocal: Artist Name   •   Producer: Producer Name",
+    "introLine2": "3D Character Model Credit (CC-BY 4.0)",
+    "introLine3": "Stage & Skybox Credits (CC-BY 4.0)",
+    "shortsBadgeLine1": "MY SONG TITLE  •  Vocal: Artist Name  •  Music: Producer Name",
+    "shortsBadgeLine2": "3D Assets Credits (CC-BY 4.0)",
+    "outroSections": [
+      {
+        "heading": "PRODUCTION",
+        "entries": [
+          { "role": "VOCAL", "value": "Artist Name" },
+          { "role": "MUSIC, ARRANGEMENT & MIXING", "value": "Producer Name" }
+        ]
+      }
+    ]
+  },
+  "shorts": {
+    "enabled": false,
+    "width": 1080,
+    "height": 1920,
+    "start": 0.0,
+    "end": 58.0,
+    "badgeStart": 53.0,
+    "badgeEnd": 58.0,
+    "segments": []
+  },
+  "subtitles": {
+    "translationsFile": null
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "fps": 60,
+  "sources": {
+    "threejs": "build/stage_raw.mp4",
+    "remotion": "build/remotion_raw.mp4",
+    "lyric_video": "build/lyric_raw.mp4"
+  },
+  "plan": [
+    { "section": "intro_credits", "source": "threejs", "transition": "cut", "transition_dur": 0.0 },
+    { "section": "verse_1", "source": "remotion", "transition": "fadewhite", "transition_dur": 0.55 },
+    { "section": "pre_chorus_1", "source": "threejs", "transition": "fade", "transition_dur": 0.50 },
+    { "section": "chorus_1", "source": "lyric_video", "transition": "fadewhite", "transition_dur": 0.28 },
+    { "section": "dance_break", "source": "lyric_video", "transition": "smoothleft", "transition_dur": 0.25 },
+    { "section": "verse_2", "source": "remotion", "transition": "fade", "transition_dur": 0.50 },
+    { "section": "pre_chorus_2", "source": "threejs", "transition": "fade", "transition_dur": 0.45 },
+    {
+      "section": "chorus_2",
+      "mode": "alternate_bars",
+      "bars_per_cut": 4,
+      "sources": ["threejs", "lyric_video"],
+      "transition": "fadewhite",
+      "transition_dur": 0.28,
+      "inner_transition": "fade",
+      "inner_transition_dur": 0.20
+    },
+    { "section": "bridge", "source": "remotion", "transition": "fadeblack", "transition_dur": 0.65 },
+    {
+      "section": "final_chorus",
+      "mode": "alternate_bars",
+      "bars_per_cut": 4,
+      "sources": ["threejs", "lyric_video"],
+      "transition": "fadewhite",
+      "transition_dur": 0.35,
+      "inner_transition": "fade",
+      "inner_transition_dur": 0.20
+    },
+    { "section": "outro", "source": "remotion", "transition": "fadeblack", "transition_dur": 0.70 }
+  ]
+}

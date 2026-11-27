@@ -1,0 +1,69 @@
+# Directories with assets, local packs, renders, and outputs
+assets/
+build/
+output/
+Neko/
+microphone/
+UsamiV5/
+白_shiro_/
+
+# Song-specific generated/local files (copy project.template.json -> project.json locally)
+project.json
+config/timeline.json
+remotion-scenes/src/data/songData.json
+usami lyrics.txt
+
+# Video files
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.m4v
+
+# Audio files
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.aac
+*.m4a
+
+# 3D models, motions, and project packs
+*.vrm
+*.vrma
+*.glb
+*.gltf
+*.fbx
+*.obj
+*.mtl
+*.blend
+*.blend1
+*.unitypackage
+
+# Images and textures
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.hdr
+*.exr
+*.tga
+*.psd
+
+# Generated subtitles / karaoke
+*.ass
+*.srt
+*.vtt
+*.lrc
+
+# Dependencies, build bundles, caches, OS & secrets
+node_modules/
+renderer/dist/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db

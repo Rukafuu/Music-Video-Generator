@@ -1,0 +1,11 @@
+{
+  "name": "usami-zero-to-one-lyric-video",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "preview:intro": "node render.mjs --preview --start 0 --duration 10",
+    "preview:drop": "node render.mjs --preview --start 78.87 --duration 10",
+    "render:full": "node render.mjs --full"
+  }
+}

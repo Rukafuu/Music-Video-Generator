@@ -1,0 +1,19 @@
+{
+  "name": "zero-to-one-renderer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --format=esm --outfile=dist/bundle.js --sourcemap",
+    "render:full": "node render.mjs --full"
+  },
+  "dependencies": {
+    "@pixiv/three-vrm": "^3.3.3",
+    "@pixiv/three-vrm-animation": "^3.3.3",
+    "playwright": "^1.51.0",
+    "three": "^0.174.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
